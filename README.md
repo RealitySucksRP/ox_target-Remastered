@@ -1,6 +1,23 @@
 # RS Orbital Target — ox_target Remastered
 
-<a href="https://reality-sucks-rp-webstore.tebex.io/package/7837366"><img src="https://dunb17ur4ymx4.cloudfront.net/packages/images/54926996f73a7a0ee0ff3216dd5636283214cfba.png" width="100%" alt="RS Orbital Target — 3D interactive targeting"></a>
+<p align="center">
+  <a href="https://reality-sucks-rp-webstore.tebex.io/package/7837366"><img src="https://dunb17ur4ymx4.cloudfront.net/packages/images/54926996f73a7a0ee0ff3216dd5636283214cfba.png" alt="RS Orbital Target cover preview" width="900"></a>
+</p>
+
+<p align="center">
+  <a href="https://github.com/RealitySucksRP/ox_target-Remastered/releases/latest/download/ox_target.zip"><img src="https://img.shields.io/badge/DOWNLOAD-ZIP-238636?style=for-the-badge" alt="Download RS Orbital Target ZIP from GitHub"></a>
+  <a href="https://reality-sucks-rp-webstore.tebex.io/package/7837366"><img src="https://img.shields.io/badge/GET%20RS%20ORBITAL%20TARGET-TEBEX-e86621?style=for-the-badge" alt="Get RS Orbital Target on Tebex"></a>
+  <a href="https://youtu.be/fIXhZ4y3IGM"><img src="https://img.shields.io/badge/WATCH-VIDEO%20PREVIEW-a82424?style=for-the-badge" alt="Watch the RS Orbital Target video preview"></a>
+</p>
+
+<p align="center">
+  <a href="https://reality-sucks-rp-webstore.tebex.io/category/free-scripts"><img src="https://img.shields.io/badge/FREE-SCRIPTS-238636?style=flat-square" alt="Browse free scripts"></a>
+  <a href="https://realitysucksrp.github.io/"><img src="https://img.shields.io/badge/RS-WEBSITE-202830?style=flat-square" alt="RealitySucksRP website"></a>
+  <a href="https://reality-sucks-rp-webstore.tebex.io/"><img src="https://img.shields.io/badge/TEBEX-STORE-b55418?style=flat-square" alt="RealitySucksRP Tebex store"></a>
+  <a href="https://discord.gg/e9V3rPHySx"><img src="https://img.shields.io/badge/JOIN-DISCORD-5865F2?style=flat-square" alt="Join the RealitySucksRP Discord"></a>
+  <a href="https://www.youtube.com/@RealitySucksRP"><img src="https://img.shields.io/badge/RS-YOUTUBE-a82424?style=flat-square" alt="RealitySucksRP YouTube channel"></a>
+  <a href="https://github.com/RealitySucksRP/ox_target-Remastered"><img src="https://img.shields.io/badge/VIEW-GITHUB-30363d?style=flat-square" alt="RS Orbital Target GitHub repository"></a>
+</p>
 
 **Free | Full source | No escrow | Version 1.21.0 | FiveM Legacy and Enhanced | MIT licensed**
 
