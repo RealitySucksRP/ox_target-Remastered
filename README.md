@@ -1,7 +1,7 @@
 # RS Orbital Target — ox_target Remastered
 
 <p align="center">
-  <a href="https://reality-sucks-rp-webstore.tebex.io/package/7837366"><img src="https://dunb17ur4ymx4.cloudfront.net/packages/images/54926996f73a7a0ee0ff3216dd5636283214cfba.png" alt="RS Orbital Target cover preview" width="900"></a>
+  <a href="https://reality-sucks-rp-webstore.tebex.io/package/7837366"><img src="docs/images/rs-release-cover.webp" alt="RS Orbital Target cover preview" width="900"></a>
 </p>
 
 <p align="center">
