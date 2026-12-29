@@ -15,7 +15,7 @@
   <a href="https://realitysucksrp.github.io/"><img src="https://img.shields.io/badge/RS-WEBSITE-202830?style=flat-square" alt="RealitySucksRP website"></a>
   <a href="https://reality-sucks-rp-webstore.tebex.io/"><img src="https://img.shields.io/badge/TEBEX-STORE-b55418?style=flat-square" alt="RealitySucksRP Tebex store"></a>
   <a href="https://discord.gg/e9V3rPHySx"><img src="https://img.shields.io/badge/JOIN-DISCORD-5865F2?style=flat-square" alt="Join the RealitySucksRP Discord"></a>
-  <a href="https://www.youtube.com/@RealitySucksRP"><img src="https://img.shields.io/badge/RS-YOUTUBE-a82424?style=flat-square" alt="RealitySucksRP YouTube channel"></a>
+  <a href="https://www.youtube.com/@RealitySucks_Scripts"><img src="https://img.shields.io/badge/RS-YOUTUBE-a82424?style=flat-square" alt="RealitySucksRP YouTube channel"></a>
   <a href="https://github.com/RealitySucksRP/ox_target-Remastered"><img src="https://img.shields.io/badge/VIEW-GITHUB-30363d?style=flat-square" alt="RS Orbital Target GitHub repository"></a>
 </p>
 
@@ -23,7 +23,7 @@
 
 RealitySucksRP's reworked third-eye targeting interface brings animated targeting feedback, color-coded interactions and custom artwork to the original Overextended ox_target foundation. Keep the familiar targeting API while giving your server a distinct visual identity.
 
-[Free on Tebex](https://reality-sucks-rp-webstore.tebex.io/package/7837366) | [Download ZIP](https://github.com/RealitySucksRP/ox_target-Remastered/releases/latest/download/ox_target.zip) | [GitHub releases](https://github.com/RealitySucksRP/ox_target-Remastered/releases) | [Website](https://realitysucksrp.github.io/) | [Discord](https://discord.gg/e9V3rPHySx) | [YouTube](https://www.youtube.com/@RealitySucksRP) | [All free scripts](https://reality-sucks-rp-webstore.tebex.io/category/free-scripts)
+[Free on Tebex](https://reality-sucks-rp-webstore.tebex.io/package/7837366) | [Download ZIP](https://github.com/RealitySucksRP/ox_target-Remastered/releases/latest/download/ox_target.zip) | [GitHub releases](https://github.com/RealitySucksRP/ox_target-Remastered/releases) | [Website](https://realitysucksrp.github.io/) | [Discord](https://discord.gg/e9V3rPHySx) | [YouTube](https://www.youtube.com/@RealitySucks_Scripts) | [All free scripts](https://reality-sucks-rp-webstore.tebex.io/category/free-scripts)
 
 [Watch gameplay preview](https://youtu.be/fIXhZ4y3IGM)
 
